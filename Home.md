@@ -1,6 +1,6 @@
 Welcome to the Demo-Project wiki!
 
-[1:21 PM] Rajesh Medarametla
+
 **Title: ProjectXYZ - Empowering Go Developers**
  
 **Introduction:**
